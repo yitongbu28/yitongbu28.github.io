@@ -3,8 +3,8 @@ title: Accessible Garage QR Code Holder
 subtitle: by HTML5 UP
 email: yb5656@eid.utexas.edu
 description: Accessible Garage Code Holder Redesign 
-baseurl: "/forty-jekyll-theme" # the subpath of your site, e.g. /blog
-url: # the base hostname & protocol for your site
+baseurl: ""
+url: "https://yitongbu28.github.io"
 author: Yitong Bu
 
 
