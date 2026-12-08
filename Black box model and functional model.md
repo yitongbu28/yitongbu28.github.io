@@ -111,7 +111,7 @@ and presented to the garage reader.
 <h3>Before Design: Manual QR Code Presentation</h3>
 
 <span class="image fit">
-    <img src="{{ '/assets/images/functional-model-before.png' | relative_url }}"
+    <img src="{{ '/assets/images/QR_Functional_Model_Before.png' | relative_url }}"
          alt="Functional model before introducing the QR code holder" />
 </span>
 
@@ -139,7 +139,7 @@ vehicle positioning.
 <h3>After Design: Assisted QR Code Presentation</h3>
 
 <span class="image fit">
-    <img src="{{ '/assets/images/functional-model-after.png' | relative_url }}"
+    <img src="{{ '/assets/images/QR_Functional_Model_After.png' | relative_url }}"
          alt="Functional model after introducing the QR code holder" />
 </span>
 
