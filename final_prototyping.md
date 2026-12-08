@@ -76,6 +76,78 @@ order: 11
 </div>
 
 <div class="box">
-<h3>Design Reflection</h3>
-<p>The final prototypes address the preliminary feedback on bulk, storage, and simplicity through a narrower rod, side-mounted components, and a dedicated storage clip. The field demonstrations provide qualitative evidence of practical application; they do not establish scanning success rates, time savings, clip retention strength, or compatibility across all vehicles. Multiple-code access and further appearance refinement remain opportunities for future development.</p>
+
+<hr class="major" />
+
+<h2>05. User Feedback</h2>
+
+<h1 style="color: #9bf1ff;">5 Users</h1>
+
+<p>
+Feedback from five users highlighted five key
+areas for further refinement of the QR-code
+holder, including reach, alignment, storage,
+usability, and scanning reliability.
+</p>
+
+<div class="row">
+
+    <div class="6u 12u$(small)">
+        <h3>
+            <span class="icon fa-arrows-h"></span>
+            Reach
+        </h3>
+        <p>
+        Adjustable length with a secure
+        locking mechanism.
+        </p>
+    </div>
+
+    <div class="6u$ 12u$(small)">
+        <h3>
+            <span class="icon fa-refresh"></span>
+            Alignment
+        </h3>
+        <p>
+        Easy angle adjustment with a stable
+        ball joint.
+        </p>
+    </div>
+
+    <div class="6u 12u$(small)">
+        <h3>
+            <span class="icon fa-car"></span>
+            Storage
+        </h3>
+        <p>
+        The side-mounted QR-code plate allows
+        more compact storage inside the vehicle.
+        </p>
+    </div>
+
+    <div class="6u$ 12u$(small)">
+        <h3>
+            <span class="icon fa-hand-paper-o"></span>
+            Usability
+        </h3>
+        <p>
+        Smooth one-handed operation and
+        a comfortable grip.
+        </p>
+    </div>
+
 </div>
+
+<hr />
+
+<h3>
+    <span class="icon fa-qrcode"></span>
+    Scanning
+</h3>
+
+<p>
+Keep the QR code flat, securely positioned,
+and free from glare to support reliable
+scanning.
+</p>
+
