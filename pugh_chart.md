@@ -2,7 +2,7 @@
 layout: post
 title: Pugh Chart
 description: Concept Evaluation and Selection
-images: assets/images/00-summary.png
+image: assets/images/00-summary.png
 nav-menu: true
 show_tile: true
 order: 9
