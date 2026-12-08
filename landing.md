@@ -2,7 +2,7 @@
 title: User Persona
 layout: landing
 description: University Staff - Daily Garage Commuter
-image: assets/images/pic07.jpg
+image: assets/images/personas_banner.webp
 nav-menu: true
 show_tile: true
 ---
