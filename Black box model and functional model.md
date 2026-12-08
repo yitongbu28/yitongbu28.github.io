@@ -2,7 +2,7 @@
 layout: post
 title: Functional Modeling
 description: Black Box Models and Functional Analysis
-image: assets/images/pic04.jpg
+image: assets/images/black-box-model.png
 nav-menu: true
 show_tile: true
 order: 4
