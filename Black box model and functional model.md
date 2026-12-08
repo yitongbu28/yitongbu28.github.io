@@ -5,7 +5,9 @@ description: Black Box Models and Functional Analysis
 image: assets/images/pic04.jpg
 nav-menu: true
 show_tile: true
+order: 4
 ---
+
 
 <h2>Overview</h2>
 
