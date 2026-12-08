@@ -1,6 +1,4 @@
 ---
-
----
 layout: page
 title: Mission Statement
 description: Project Overview and Design Objectives
