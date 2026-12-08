@@ -2,7 +2,7 @@
 layout: landing
 title: Idea Generation
 description: Mind Mapping and Near- and Distant-Domain Analogies
-image: assets/images/idea-generation/mind-mapping.webp
+image: assets/images/mind-mapping.webp
 nav-menu: true
 show_tile: true
 order: 6
@@ -13,7 +13,7 @@ order: 6
 <div class="inner">
 <header class="major"><h2>01. Mind Mapping</h2></header>
 <p>Mind mapping was used to explore potential solutions for an accessible garage QR code holder, expanding the design space around reach, QR code retention, protection, alignment, visibility, vehicle compatibility, storage and ease of operation.</p>
-<a href="{{ '/assets/images/idea-generation/mind-mapping.webp' | relative_url }}" class="image fit" target="_blank" rel="noopener"><img src="{{ '/assets/images/idea-generation/mind-mapping.webp' | relative_url }}" alt="Original idea generation mind map" /></a>
+<a href="{{ '/assets/images/mind-mapping.webp' | relative_url }}" class="image fit" target="_blank" rel="noopener"><img src="{{ '/assets/images/mind-mapping.webp' | relative_url }}" alt="Original idea generation mind map" /></a>
 <p style="text-align:center;">Figure 1. Original mind map. Click the image to view it at full size.</p>
 </div>
 </section>
@@ -28,12 +28,12 @@ order: 6
 <div class="row">
 <div class="6u 12u$(small)">
 <h3>Near Domain: Selfie stick</h3>
-<span class="image fit"><img src="{{ '/assets/images/idea-generation/selfie-stick.jpg' | relative_url }}" alt="Selfie stick" style="height:260px; object-fit:contain; background:#fff;" /></span>
+<span class="image fit"><img src="{{ '/assets/images/selfie-stick.jpg' | relative_url }}" alt="Selfie stick" style="height:260px; object-fit:contain; background:#fff;" /></span>
 <p>Extend the credential beyond the hand using a telescopic structure.</p>
 </div>
 <div class="6u$ 12u$(small)">
 <h3>Distant Domain: Fishing rod and reel</h3>
-<span class="image fit"><img src="{{ '/assets/images/idea-generation/fishing-rod.jpg' | relative_url }}" alt="Fishing rod and reel" style="height:260px; object-fit:contain; background:#fff;" /></span>
+<span class="image fit"><img src="{{ '/assets/images/fishing-rod.jpg' | relative_url }}" alt="Fishing rod and reel" style="height:260px; object-fit:contain; background:#fff;" /></span>
 <p>Explore lightweight extended reach and controlled deployment.</p>
 </div>
 </div>
@@ -43,12 +43,12 @@ order: 6
 <div class="row">
 <div class="6u 12u$(small)">
 <h3>Near Domain: Telescopic umbrella</h3>
-<span class="image fit"><img src="{{ '/assets/images/idea-generation/telescopic-umbrella.jpg' | relative_url }}" alt="Telescopic umbrella" style="height:260px; object-fit:contain; background:#fff;" /></span>
+<span class="image fit"><img src="{{ '/assets/images/telescopic-umbrella.jpg' | relative_url }}" alt="Telescopic umbrella" style="height:260px; object-fit:contain; background:#fff;" /></span>
 <p>Use nested sections to collapse the device for storage.</p>
 </div>
 <div class="6u$ 12u$(small)">
 <h3>Distant Domain: Slap bracelet</h3>
-<span class="image fit"><img src="{{ '/assets/images/idea-generation/slap-bracelet.jpg' | relative_url }}" alt="Slap bracelet" style="height:260px; object-fit:contain; background:#fff;" /></span>
+<span class="image fit"><img src="{{ '/assets/images/slap-bracelet.jpg' | relative_url }}" alt="Slap bracelet" style="height:260px; object-fit:contain; background:#fff;" /></span>
 <p>Explore compact storage through a flexible, coiling structure.</p>
 </div>
 </div>
@@ -58,12 +58,12 @@ order: 6
 <div class="row">
 <div class="6u 12u$(small)">
 <h3>Near Domain: Telescopic card holder</h3>
-<span class="image fit"><img src="{{ '/assets/images/idea-generation/telescopic-card-holder.jpg' | relative_url }}" alt="Telescopic card holder" style="height:260px; object-fit:contain; background:#fff;" /></span>
+<span class="image fit"><img src="{{ '/assets/images/telescopic-card-holder.jpg' | relative_url }}" alt="Telescopic card holder" style="height:260px; object-fit:contain; background:#fff;" /></span>
 <p>Secure a printed credential on an extended support.</p>
 </div>
 <div class="6u$ 12u$(small)">
 <h3>Distant Domain: Trash grabber</h3>
-<span class="image fit"><img src="{{ '/assets/images/idea-generation/trash-grabber.jpg' | relative_url }}" alt="Trash grabber" style="height:260px; object-fit:contain; background:#fff;" /></span>
+<span class="image fit"><img src="{{ '/assets/images/trash-grabber.jpg' | relative_url }}" alt="Trash grabber" style="height:260px; object-fit:contain; background:#fff;" /></span>
 <p>Explore remote gripping or clamping mechanisms.</p>
 </div>
 </div>
@@ -73,12 +73,12 @@ order: 6
 <div class="row">
 <div class="6u 12u$(small)">
 <h3>Near Domain: Barcode / QR scanner aiming guide</h3>
-<span class="image fit"><img src="{{ '/assets/images/idea-generation/scanner-aiming-guide.jpg' | relative_url }}" alt="Barcode / QR scanner aiming guide" style="height:260px; object-fit:contain; background:#fff;" /></span>
+<span class="image fit"><img src="{{ '/assets/images/scanner-aiming-guide.jpg' | relative_url }}" alt="Barcode / QR scanner aiming guide" style="height:260px; object-fit:contain; background:#fff;" /></span>
 <p>Use visual cues to assist QR code alignment.</p>
 </div>
 <div class="6u$ 12u$(small)">
 <h3>Distant Domain: Backup camera guiding lines</h3>
-<span class="image fit"><img src="{{ '/assets/images/idea-generation/backup-camera-guide.jpg' | relative_url }}" alt="Backup camera guiding lines" style="height:260px; object-fit:contain; background:#fff;" /></span>
+<span class="image fit"><img src="{{ '/assets/images/backup-camera-guide.jpg' | relative_url }}" alt="Backup camera guiding lines" style="height:260px; object-fit:contain; background:#fff;" /></span>
 <p>Explore visual positioning and distance guidance.</p>
 </div>
 </div>
@@ -88,12 +88,12 @@ order: 6
 <div class="row">
 <div class="6u 12u$(small)">
 <h3>Near Domain: Adjustable phone stand</h3>
-<span class="image fit"><img src="{{ '/assets/images/idea-generation/adjustable-phone-stand.jpg' | relative_url }}" alt="Adjustable phone stand" style="height:260px; object-fit:contain; background:#fff;" /></span>
+<span class="image fit"><img src="{{ '/assets/images/adjustable-phone-stand.jpg' | relative_url }}" alt="Adjustable phone stand" style="height:260px; object-fit:contain; background:#fff;" /></span>
 <p>Use adjustable joints to orient the credential.</p>
 </div>
 <div class="6u$ 12u$(small)">
 <h3>Distant Domain: Flexible gooseneck</h3>
-<span class="image fit"><img src="{{ '/assets/images/idea-generation/flexible-gooseneck.jpg' | relative_url }}" alt="Flexible gooseneck" style="height:260px; object-fit:contain; background:#fff;" /></span>
+<span class="image fit"><img src="{{ '/assets/images/flexible-gooseneck.jpg' | relative_url }}" alt="Flexible gooseneck" style="height:260px; object-fit:contain; background:#fff;" /></span>
 <p>Explore flexible positioning and angular adjustment.</p>
 </div>
 </div>
@@ -102,6 +102,6 @@ order: 6
 <header class="major"><h2>03. Design Opportunities</h2></header>
 <p>The exploration suggests candidate mechanisms for extended reach, compact retraction, secure credential retention, visual alignment and adjustable orientation. These are concept-generation inputs, not validated performance results or final concept selections.</p>
 <p>Reference images are from the original design research worksheet; they are not photographs of the final prototype.</p>
-<ul class="actions"><li><a class="button" href="{{ '/assets/images/idea-generation/near-domain-distant-domain.docx' | relative_url }}">Download Original Analogy Worksheet</a></li></ul>
+<ul class="actions"><li><a class="button" href="{{ '/assets/images/near-domain-distant-domain.docx' | relative_url }}">Download Original Analogy Worksheet</a></li></ul>
 </div></section>
 </div>
