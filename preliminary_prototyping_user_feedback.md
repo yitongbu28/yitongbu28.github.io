@@ -2,7 +2,7 @@
 layout: post
 title: Preliminary Prototyping & User Feedback
 description: Looks-Like Prototype and User Evaluation
-image: assets/images/looks-like-prototype.webp
+image: assets/images/looks-like-prototype1.webp
 nav-menu: true
 show_tile: true
 order: 10
