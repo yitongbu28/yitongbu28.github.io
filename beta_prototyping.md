@@ -2,7 +2,7 @@
 layout: post
 title: Beta Prototyping & Future Work
 description: Product-Level Material Selection and Future Functional Improvements
-image: assets/images/beta-prototyping/beta-prototype-render.png
+image: assets/images/beta-prototype-render.png
 nav-menu: true
 show_tile: true
 order: 12
@@ -36,23 +36,24 @@ order: 12
 
 <hr class="major" />
 
-<h2>03. Future Work</h2>
-<p>Two additional functions are proposed to broaden the tool's compatibility and reduce uncertainty during garage access.</p>
 
-<div class="row">
-  <div class="6u 12u$(small)">
-    <h3><span class="icon fa-mobile"></span> Printed and Digital QR-Code Compatibility</h3>
-    <p>Develop an interchangeable credential interface that can securely hold either a printed QR code or a smartphone displaying a digital QR code. The design should accommodate different phone sizes, maintain screen visibility, and minimize glare and accidental screen touches.</p>
-    <p><strong>Future validation:</strong> Assess retention, tool balance, one-handed operation, and scanning reliability for both credential types.</p>
-  </div>
-  <div class="6u$ 12u$(small)">
-    <h3><span class="icon fa-crosshairs"></span> QR-Code Reader Alignment Feedback</h3>
-    <p>Develop a visual alignment aid or sensor-based feedback mechanism that helps users determine whether the QR code is positioned within the reader's effective scanning region. The interface should guide adjustment of distance, lateral position, and orientation before the user attempts a scan.</p>
-    <p><strong>Future validation:</strong> Characterize the readable region of different garage scanners and evaluate whether the feedback reduces positioning errors, repeated scanning attempts, and interaction time.</p>
-  </div>
-</div>
+<hr class="major" />
 
-<div class="box">
-  <h3>Development Status</h3>
-  <p>The beta prototype is a CAD-based material visualization. Material selection, locking performance, smartphone compatibility, and scanner alignment feedback are proposed development directions and have not yet been experimentally validated.</p>
-</div>
+<h2>Future Work</h2>
+
+<ul>
+    <li>
+        <strong>Printed and Digital QR-Code Compatibility:</strong>
+        Develop an adaptable holder that accommodates both printed
+        QR codes and smartphones displaying digital QR codes.
+    </li>
+
+    <li>
+        <strong>QR-Code Reader Alignment:</strong>
+        Develop an alignment feedback mechanism that informs
+        users whether the QR code is positioned within the
+        reader's effective scanning range, reducing repeated
+        positioning and scanning attempts.
+    </li>
+</ul>
+
