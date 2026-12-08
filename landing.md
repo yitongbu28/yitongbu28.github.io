@@ -1,4 +1,3 @@
-
 ---
 title: User Persona
 layout: landing
