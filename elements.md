@@ -200,23 +200,16 @@ scanner. However, this approach depends on
 individual parking skills and vehicle positioning.
 </p>
 
+
 <div class="box">
     <h3>Design Opportunity</h3>
     <p>
-    Bridge the gap between QR code presentation
-    and extended reaching capability to improve
-    the parking garage access experience for
-    drivers.
+        Bridge the gap between QR code presentation
+        and extended reaching capability to improve
+        the parking garage access experience for
+        drivers.
     </p>
 </div>
-
 </div>
 </section>
-</div>
-
-</div>
-
-</div>
-</section>
-
 </div>
