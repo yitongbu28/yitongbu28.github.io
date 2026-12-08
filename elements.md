@@ -59,6 +59,10 @@ or exiting parking garages.
 
     <div class="4u$ 12u$(medium)">
         <h3>
+        <span class="image fit">
+    <img src="assets/images/state_of_art1.png"
+         alt="Telescopic Rod Card" />
+</span>
             <span class="icon fa-car"></span>
             Reduce Frustration
         </h3>
