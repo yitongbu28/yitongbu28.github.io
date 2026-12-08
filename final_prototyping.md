@@ -2,7 +2,7 @@
 layout: post
 title: Final Prototyping
 description: Feedback-Driven Design Refinement and Real-World Demonstration
-image: assets/images/final-prototyping/looks-like-prototype.webp
+image: assets/images/looks-like-prototype.webp
 nav-menu: true
 show_tile: true
 order: 11
@@ -50,14 +50,14 @@ order: 11
 
 <h2>02. Final Looks-Like Prototype</h2>
 <p>The looks-like prototype illustrates the revised compact form, side-mounted QR-code plate, ball joint, and integrated storage clip. A proposed refinement is to rotate the clip 90 degrees relative to the QR-code plate to improve storage orientation.</p>
-<span class="image fit"><a href="{{ '/assets/images/final-prototyping/looks-like-prototype.webp' | relative_url }}"><img src="{{ '/assets/images/final-prototyping/looks-like-prototype.webp' | relative_url }}" alt="Annotated final looks-like prototype showing the side-mounted plate, ball joint, rod and storage clip" /></a></span>
+<span class="image fit"><a href="{{ '/assets/images/looks-like-prototype.webp' | relative_url }}"><img src="{{ '/assets/images/looks-like-prototype.webp' | relative_url }}" alt="Annotated final looks-like prototype showing the side-mounted plate, ball joint, rod and storage clip" /></a></span>
 <p style="text-align: center; font-size: 0.85em;">Figure 1. Final looks-like prototype and proposed storage-clip orientation revision.</p>
 
 <hr class="major" />
 
 <h2>03. Final Works-Like Prototype</h2>
 <p>The works-like prototype demonstrates the mechanical functions of the revised design: extending and retracting the rod, holding a printed QR code, and adjusting the plate angle through the ball joint. The side-mounted plate illustrates the compact arrangement in a functional prototype.</p>
-<span class="image fit"><a href="{{ '/assets/images/final-prototyping/works-like-prototype.webp' | relative_url }}"><img src="{{ '/assets/images/final-prototyping/works-like-prototype.webp' | relative_url }}" alt="Annotated works-like prototype showing the telescopic rod, side-mounted QR-code plate and ball-joint angle adjustment" /></a></span>
+<span class="image fit"><a href="{{ '/assets/images/works-like-prototype.webp' | relative_url }}"><img src="{{ '/assets/images/works-like-prototype.webp' | relative_url }}" alt="Annotated works-like prototype showing the telescopic rod, side-mounted QR-code plate and ball-joint angle adjustment" /></a></span>
 <p style="text-align: center; font-size: 0.85em;">Figure 2. Works-like prototype with adjustable reach and QR-code orientation.</p>
 
 <hr class="major" />
@@ -66,11 +66,11 @@ order: 11
 <p>The works-like prototype was demonstrated at two parking garage reader configurations. These demonstrations illustrate how the holder can position a printed QR code near the scanner from the vehicle. In the first photograph, the reader displays a successful access message; the second photograph shows positioning at a different reader configuration.</p>
 <div class="row">
 <div class="6u 12u$(small)">
-<span class="image fit"><a href="{{ '/assets/images/final-prototyping/garage-test-01.webp' | relative_url }}"><img src="{{ '/assets/images/final-prototyping/garage-test-01.webp' | relative_url }}" alt="Works-like prototype held toward a garage reader displaying Thank you! Please enter" /></a></span>
+<span class="image fit"><a href="{{ '/assets/images/garage-test-01.webp' | relative_url }}"><img src="{{ '/assets/images/garage-test-01.webp' | relative_url }}" alt="Works-like prototype held toward a garage reader displaying Thank you! Please enter" /></a></span>
 <p style="text-align: center; font-size: 0.85em;">Figure 3. In-vehicle demonstration at a garage reader displaying successful access.</p>
 </div>
 <div class="6u$ 12u$(small)">
-<span class="image fit"><a href="{{ '/assets/images/final-prototyping/garage-test-02.webp' | relative_url }}"><img src="{{ '/assets/images/final-prototyping/garage-test-02.webp' | relative_url }}" alt="Works-like prototype positioned at a recessed parking garage QR-code scanner" /></a></span>
+<span class="image fit"><a href="{{ '/assets/images/garage-test-02.webp' | relative_url }}"><img src="{{ '/assets/images/garage-test-02.webp' | relative_url }}" alt="Works-like prototype positioned at a recessed parking garage QR-code scanner" /></a></span>
 <p style="text-align: center; font-size: 0.85em;">Figure 4. QR-code positioning at a recessed scanner.</p>
 </div>
 </div>
